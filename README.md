@@ -3,8 +3,6 @@
 A curated list of open tools, rules data, AI game masters, agent frameworks, and datasets for running Dungeons & Dragons
 5th edition (2024 rules, SRD 5.2.1) with AI agents. Every entry lists its licence. Updated 2026-11-30.
 
-Sister project: [D&D Agents](https://github.com/d123d/dnd-agents), documents and tools that let AI agents run full campaigns
-in an open, copyright-free world built from myth and legend (in progress).
 
 ## Contents
 
