@@ -1,7 +1,7 @@
 # Awesome D&D [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated list of open tools, rules data, AI game masters, agent frameworks, and datasets for running Dungeons & Dragons
-5th edition (2024 rules, SRD 5.2.1) with AI agents. Every entry lists its licence. Updated 2026-11-30.
+5th edition (2024 rules, SRD 5.2.1) with AI agents. Every entry lists its licence. Updated 2026-12-16.
 
 
 ## Contents
@@ -14,6 +14,7 @@ A curated list of open tools, rules data, AI game masters, agent frameworks, and
 - [MCP servers](#mcp-servers)
 - [Memory and narrative engines](#memory-and-narrative-engines)
 - [Datasets and benchmarks](#datasets-and-benchmarks)
+- [Table and prep tools](#table-and-prep-tools)
 - [Other open game systems](#other-open-game-systems)
 - [Training corpus](#training-corpus)
 
@@ -28,7 +29,7 @@ A curated list of open tools, rules data, AI game masters, agent frameworks, and
 - [srd-5.2.1](https://github.com/adkinn/srd-5.2.1) - SRD 5.2.1 as structured JSON, with an MCP server. CC-BY-4.0.
 - [5e-database](https://github.com/5e-bits/5e-database) - SRD 5.1 and 5.2 as JSON. MIT code, CC-BY-4.0/OGL data.
 - [5e-database-sqlite](https://github.com/vkama/5e-database-sqlite) - The same data as SQLite. MIT code.
-- [Open5e API](https://api.open5e.com/v2/documents/) - SRD plus open third-party content; licence per document.
+- [Open5e API](https://api.open5e.com/v2/documents/) - SRD plus open third-party content; licence per document. Site source: [open5e](https://github.com/open5e/open5e), modified MIT (excludes art and third-party SRD content).
 - [D&D 5e API](https://www.dnd5eapi.co/) - REST API over the SRD. MIT API.
 - [dnd5e (Foundry VTT)](https://github.com/foundryvtt/dnd5e) - SRD 5.2 content in Foundry format. MIT.
 - [D-D-2024-spells-data](https://github.com/arshk-dm/D-D-2024-spells-data) - 2024 spells as CSV. MIT.
@@ -41,6 +42,7 @@ A curated list of open tools, rules data, AI game masters, agent frameworks, and
 - [dungeon-master-ai](https://github.com/kiselyovd/dungeon-master-ai) - Server-authoritative combat in Rust: action economy, reach, cover, turn state machine. MIT.
 - [dnd-5e-core](https://github.com/codingame-team/dnd-5e-core) - Python combat, multiattack, conditions (older SRD). MIT.
 - [Arbiter-Arena](https://github.com/Nitrix119/Arbiter-Arena) - Data-driven combat simulator for testing AI agents. Apache-2.0.
+- [d20](https://github.com/avrae/d20) - Fast dice engine: full roll grammar, keep/drop, rerolls, exploding dice, roll trees. MIT.
 
 ## AI dungeon masters and agent frameworks
 
@@ -53,6 +55,9 @@ A curated list of open tools, rules data, AI game masters, agent frameworks, and
 - [dungeon-master](https://github.com/Jikodis/dungeon-master) - "Agentic OS for DMs": Markdown plus Claude skills. MIT.
 - [open-tabletop-gm](https://github.com/Bobby-Gray/open-tabletop-gm) - LLM-agnostic GM framework. Custom licence: read before reuse.
 - [AiChatTrpg](https://github.com/Leehow/AiChatTrpg) - GM from a rules PDF plus a module. Apache-2.0.
+- [halxp-voice-gamemaster](https://github.com/HAL-XP/halxp-voice-gamemaster) - Voiced Claude GM for home tables: speaks every NPC, tactical map on a TV, phones as sheets and dice, local speech recognition. SRD 5.2.1. AGPL-3.0 code; bundled adventures and media CC-BY-NC-SA.
+- [diceframe](https://github.com/diceframe/diceframe) - Self-hosted AI tabletop platform: several rule systems, web UI, multiplayer, lorebook, dice checks, state tracking, chat bot. AGPL-3.0.
+- [codex-questforge](https://github.com/adrianmelic/codex-questforge) - Codex-driven RPG runner with persistent 5e-compatible campaigns, dice, visuals and ambience. MIT.
 
 ## Agent skills and prompt packs
 
@@ -63,6 +68,7 @@ A curated list of open tools, rules data, AI game masters, agent frameworks, and
 
 - [mnehmos.rpg.mcp](https://github.com/Mnehmos/mnehmos.rpg.mcp) - Rules-enforced 5e backend as 28 MCP tools. MIT.
 - [dndkit](https://pypi.org/project/dndkit/) - MCP campaign and dice server for voice GMs. MIT.
+- [dnd-mcp (procload)](https://github.com/procload/dnd-mcp) - The D&D 5e API as MCP resources, tools and prompts. MIT.
 - [dnd-mcp](https://github.com/heffrey78/dnd-mcp), [5eMCP](https://github.com/jazzsequence/5eMCP), [gamemaster-mcp](https://github.com/study-flamingo/gamemaster-mcp) - Rules lookup MCPs (2024 default). No licence stated.
 
 ## Memory and narrative engines
@@ -78,6 +84,15 @@ A curated list of open tools, rules data, AI game masters, agent frameworks, and
 - [RPGBench](https://arxiv.org/abs/2502.00595) - Rule checks plus an LLM judge, with a human-agreement study.
 - [tale-suite](https://github.com/microsoft/tale-suite) - Text-adventure benchmark with ReAct and reasoning agents. MIT.
 - [CriticaLLM](https://arxiv.org/pdf/2610.21525) - Autonomous GM split into story, exploration and combat phases, with an LLM judge.
+
+## Table and prep tools
+
+- [avrae](https://github.com/avrae/avrae) - Discord bot for running 5e: dice, initiative, character sheets, aliases. GPL-3.0.
+- [dungeon-master-tool](https://github.com/elymsyr/dungeon-master-tool) - Cross-platform DM app: world building on your own rules, second screen, battle map, online play. CC-BY-NC-4.0.
+- [COMPASS](https://github.com/DSPaul/COMPASS) - Resource manager for TTRPG books, maps and files. AGPL-3.0.
+- [Eigengrau's Essential Establishment Generator](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator) - Town generator with buildings, NPCs and relationships, for any fantasy setting. MIT.
+- [dndGenerator](https://github.com/Cellule/dndGenerator) - NPC generator. MIT.
+- [DND-5e-LaTeX-Template](https://github.com/rpgtex/DND-5e-LaTeX-Template) - LaTeX package that typesets material in the 5e book style. MIT.
 
 ## Other open game systems
 
