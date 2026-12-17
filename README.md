@@ -58,6 +58,8 @@ A curated list of open tools, rules data, AI game masters, agent frameworks, and
 - [halxp-voice-gamemaster](https://github.com/HAL-XP/halxp-voice-gamemaster) - Voiced Claude GM for home tables: speaks every NPC, tactical map on a TV, phones as sheets and dice, local speech recognition. SRD 5.2.1. AGPL-3.0 code; bundled adventures and media CC-BY-NC-SA.
 - [diceframe](https://github.com/diceframe/diceframe) - Self-hosted AI tabletop platform: several rule systems, web UI, multiplayer, lorebook, dice checks, state tracking, chat bot. AGPL-3.0.
 - [codex-questforge](https://github.com/adrianmelic/codex-questforge) - Codex-driven RPG runner with persistent 5e-compatible campaigns, dice, visuals and ambience. MIT.
+- [Project_Infinity](https://github.com/electronistu/Project_Infinity) - Browser 5e-compatible RPG: the engine rolls real dice and keeps the stats, the AI DM narrates; per-turn illustrations, initiative bar. MIT code, SRD licence file.
+- [dnd-llm-game](https://github.com/tegridydev/dnd-llm-game) - Solo party game where code owns dice, combat, resources and progression and the model only narrates; any local or hosted OpenAI-compatible model. Permissive custom licence (IDCDW).
 
 ## Agent skills and prompt packs
 
